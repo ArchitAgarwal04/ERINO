@@ -2,12 +2,10 @@ import axios from 'axios';
 
 // Create axios instance with default config
 const api = axios.create({
-  baseURL: 'https://erion-assignment.onrender.com/api',
+  baseURL: process.env.VITE_API_URL ? `${process.env.VITE_API_URL}/api` : '/api',
   withCredentials: true,
   headers: {
-    'Content-Type': 'application/json',
-    'Access-Control-Allow-Origin': 'https://erion-assignment.vercel.app',
-    'Access-Control-Allow-Credentials': 'true'
+    'Content-Type': 'application/json'
   },
 });
 

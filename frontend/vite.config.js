@@ -8,7 +8,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'https://erion-assignment.onrender.com',
+        target: 'https://erino-xfar.onrender.com',
         changeOrigin: true,
         secure: true,
       }
